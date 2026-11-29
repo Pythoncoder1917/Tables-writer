@@ -1,0 +1,10 @@
+#Satvik 
+while True:
+    try:
+        num = int(input("Enter Number: "))
+        multiple = int(input("Enter How many multiple you want: "))
+        for i in range(0,multiple+1):
+            print(f"{num} X {i} = {num*i}")
+    except:   
+        print("Enter Valid Input")
+        continue
